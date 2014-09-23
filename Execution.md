@@ -27,4 +27,9 @@ This section refers the the CLI program. For the GUI version, see [the GUI page]
  2. Stuff from level 1, and the memory, accumulator and instruction counter is also printed at each step.
  3. Stuff from level 2, and prints numeric code of current instruction, and other information which is probably not useful.
 
+Other Facts
+===========
+
+ - Memory is stored in a decimalised twos-complement (`999` == `-1`, `998` == `-2`, ..., `500` == `-500`, `499` == `499`, ..., `0` == `0`)
+
 Next page: [The GUI](./GUI)

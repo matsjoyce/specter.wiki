@@ -20,11 +20,13 @@ Debugging
 
 This section refers the the CLI program. For the GUI version, see [the GUI page](./GUI).
 
-`yaplmc` comes with several debugging levels (the layers stack, so the information about layers above :
+`yaplmc` comes with several debugging levels (the layers stack, so the information about layers above:
 
  0. This is the default. No debug information is printed.
  1. The current instruction is printed, along with the action it will perform.
  2. Stuff from level 1, and the memory, accumulator and instruction counter is also printed at each step.
  3. Stuff from level 2, and prints numeric code of current instruction, and other information which is probably not useful.
+
+The debug level can be set by repeating the `-d` command line flag.
 
 Next page: [The GUI](./GUI)

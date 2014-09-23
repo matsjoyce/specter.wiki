@@ -25,3 +25,5 @@ This section refers the the CLI program. For the GUI version, see [the GUI page]
  1. The current instruction is printed, along with the action it will perform.
  2. Stuff from level 1, and the memory, accumulator and instruction counter is also printed at each step.
  3. Stuff from level 2, and prints numeric code of current instruction, and other information which is probably not useful.
+
+Next page: [The GUI](./GUI)

@@ -18,7 +18,7 @@ Execution Errors
 Debugging
 =========
 
-This section refers the the CLI program. For the GUI version, see [the GUI page](./GUI).
+This section refers to the CLI program. For the GUI version, see [the GUI page](./GUI).
 
 `yaplmc` comes with several debugging levels (the layers stack, so the information about layers above:
 
@@ -28,5 +28,10 @@ This section refers the the CLI program. For the GUI version, see [the GUI page]
  3. Stuff from level 2, and prints numeric code of current instruction, and other information which is probably not useful.
 
 The debug level can be set by repeating the `-d` command line flag.
+
+Other Facts
+===========
+
+ - Memory is stored in a decimalised twos-complement (`999` == `-1`, `998` == `-2`, ..., `500` == `-500`, `499` == `499`, ..., `0` == `0`)
 
 Next page: [The GUI](./GUI)

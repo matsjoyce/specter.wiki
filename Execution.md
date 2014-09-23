@@ -17,7 +17,7 @@ While running, `yaplmc` also checks for:
 Debugging
 =========
 
-This section refers the the CLI program. For the GUI version, see [the GUI page](./GUI.md).
+This section refers the the CLI program. For the GUI version, see [the GUI page](./GUI).
 
 `yaplmc` comes with several debugging levels (the layers stack, so the information about layers above :
 

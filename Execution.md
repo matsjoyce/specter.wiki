@@ -18,7 +18,7 @@ Execution Errors
 Debugging
 =========
 
-This section refers the the CLI program. For the GUI version, see [the GUI page](./GUI).
+This section refers to the CLI program. For the GUI version, see [the GUI page](./GUI).
 
 `yaplmc` comes with several debugging levels (the layers stack, so the information about layers above :
 

@@ -9,10 +9,11 @@ Execution Cycle
 
 Simple and effective.
 
-While running, `yaplmc` also checks for:
+Execution Errors
+=================
 
- - Invalid memory addresses
- - Invalid instructions
+ - `Invalid memory address` - The address is not in the range (0 - 99).
+ - `Invalid instruction` - The instruction is not recognised.
 
 Debugging
 =========

@@ -65,6 +65,16 @@ Assembly
  - First read the program, remove comments, get the mnemonic and address (if any) and make a table of label to line
  - The list of mnemonics is then converted into a list of numeric codes, with the address (if any) resolved (if it is a label) and combined with the numeric code
 
+Assembly Errors
+===============
+
+ - `Duplicate label 'X' on lines Y and Z` - A label has been used twice. Change one of them to a different name.
+ - `Invalid mnemonic at line X: 'Y'` - `Y` is not a valid mnemonic. Only the ones above are accepted (no Easter eggs yet!).
+ - `Invalid line X: 'Y'` - Line `X` could not be parsed.
+ - `Bad argument on line X: 'Y'` - `Y` is not on integer or is too large.
+ - `Instruction on line X takes an argument: 'Y'` - `Y` takes an argument.
+ - `Instruction on line X has no argument: 'Y'` - `Y` does not take an argument.
+
 Example Program
 ===============
 

@@ -3,4 +3,18 @@ The GUI
 
 `yaplmc` comes with a `tkinter` GUI, which may provide a nicer interface to work with.
 
+Assembling:
+![](./screenshot2.png)
+
+Running:
 ![](./screenshot.png)
+
+Error (for explanation see):
+![](./screenshot3.png)
+
+Explanation of buttons:
+
+ - `Run to halt` - Run until a `HLT` instruction is encountered.
+ - `Run one step` - Execute next instruction, then halt. Can be presses multiple times for "step though" effect.
+ - `Reset` - Reset registers and memory. Equivalent to restarting the program.
+ - `Exit` - Does what is says on the packet.

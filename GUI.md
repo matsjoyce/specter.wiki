@@ -4,12 +4,15 @@ The GUI
 `yaplmc` comes with a `tkinter` GUI, which may provide a nicer interface to work with.
 
 Assembling:
+
 ![](./screenshot2.png)
 
 Running:
+
 ![](./screenshot.png)
 
-Error (for explanation see):
+Error (for explanation see [Assembly Errors](./Assembling#assembly-errors)):
+
 ![](./screenshot3.png)
 
 Explanation of buttons:

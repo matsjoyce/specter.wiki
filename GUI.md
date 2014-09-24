@@ -3,13 +3,15 @@ The GUI
 
 `yaplmc` comes with a `tkinter` GUI, which may provide a nicer interface to work with.
 
+![](./screenshot.png)
+
 Assembling:
 
 ![](./screenshot2.png)
 
-Running:
+Running (with color markers):
 
-![](./screenshot.png)
+![](./screenshot4.png)
 
 Error (for explanation see [Assembly Errors](./Assembling#assembly-errors)):
 

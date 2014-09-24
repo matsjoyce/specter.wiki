@@ -21,3 +21,10 @@ Explanation of buttons:
  - `Run one step` - Execute next instruction, then halt. Can be presses multiple times for "step though" effect.
  - `Reset` - Reset registers and memory. Equivalent to restarting the program.
  - `Exit` - Does what is says on the packet.
+
+Explanation of colors in memory and accumulator:
+
+ - `Red` - Was written to in the last step.
+ - `Yellow` - Was read in the last step.
+ - `Green` - Instruction was executed in the last step.
+ - `White` - Nothing happened.

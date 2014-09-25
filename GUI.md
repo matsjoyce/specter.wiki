@@ -42,3 +42,5 @@ Command line options:
  - `-f FILE`, `--file FILE` - lmc file (skips file open dialog)
  - `-l`, `--licence` - display licence
  - `-V`, `--version ` - display version
+
+Also see: [The CLI](./CLI)

@@ -50,11 +50,11 @@ xxx          | DAT           | Data declaration   | Sets the value at its addres
  2. `DAT` is not a real instruction, as it never makes it to the processor. Instead, it simply places its value instead of an instruction. E.g. `DAT  123` results in the code `123`. It can be used with labels to provide variables. E.g.:
 
     ```
-    INP
-    ADD ONE
-    OUT
-    HLT
-    ONE DAT 1
+            INP
+            ADD ONE
+            OUT
+            HLT
+    ONE     DAT 1
     ```
 
 Assembly
@@ -80,13 +80,14 @@ Example Program
 
 ```
 # Add two numbers
-INP
-STA FIRST
-INP
-ADD FIRST
-OUT
-HLT
-FIRST DAT
+
+        INP
+        STA FIRST
+        INP
+        ADD FIRST
+        OUT
+        HLT
+FIRST   DAT
 ```
 
 This program will assemble into the following numeric codes:
@@ -104,3 +105,4 @@ This program will assemble into the following numeric codes:
 Other examples can be found in the `examples` folder.
 
 Next page: [Execution](./Execution)
+Also see: [Assembler Style Guide](./Assembler Style Guide)

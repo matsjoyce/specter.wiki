@@ -106,4 +106,5 @@ Other examples can be found in the `examples` folder.
 
 Next page: [Execution](./Execution)
 
-Also see: [Assembler Style Guide](./Assembler Style Guide)
+Also see: [LMC Style Guide](./LMC Style Guide)
+

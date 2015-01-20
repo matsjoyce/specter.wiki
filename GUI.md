@@ -21,7 +21,7 @@ Explanation of buttons:
 
  - `Run to halt` - Run until a `HLT` instruction is encountered. The speed of simulation can be changed by the `Speed` slider. The units are in seconds.
  - `Pause` - Stop the program running if the code was set running by `Run to halt`.
- - `Run one step` - Execute next instruction, then halt. Can be presses multiple times for "step though" effect.
+ - `Run one step` - Execute next instruction, then halt. Can be pressed multiple times for "step though" effect.
  - `Reset` - Reset registers and memory. Equivalent to restarting the program.
  - `Exit` - Does what is says on the packet.
 

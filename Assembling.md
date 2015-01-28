@@ -1,5 +1,8 @@
+Assembling
+==========
+
 `lmc` file format
-===============
+-----------------
 
 An `lmc` file is composed of lines, with each line in the following format:
 
@@ -28,7 +31,7 @@ Comments begin with `#` (python-style) and can be on the end of a line or take u
  - `# Main loop below`
 
 Instructions
-============
+------------
 
 `x` denotes an address.
 
@@ -58,7 +61,7 @@ xxx          | DAT           | Data declaration   | Sets the value at its addres
     ```
 
 Assembly
-========
+--------
 
 `yaplmc` assembles a program in the following way:
 
@@ -66,7 +69,7 @@ Assembly
  - The list of mnemonics is then converted into a list of numeric codes, with the address (if any) resolved (if it is a label) and combined with the numeric code
 
 Assembly Errors
-===============
+---------------
 
  - `Duplicate label 'X' on lines Y and Z` - A label has been used twice. Change one of them to a different name.
  - `Invalid mnemonic at line X: 'Y'` - `Y` is not a valid mnemonic. Only the ones above are accepted (no Easter eggs yet!).
@@ -76,7 +79,7 @@ Assembly Errors
  - `Instruction on line X has no argument: 'Y'` - `Y` does not take an argument.
 
 Example Program
-===============
+---------------
 
 ```
 # Add two numbers
@@ -107,4 +110,3 @@ Other examples can be found in the `examples` folder.
 Next page: [Execution](./Execution)
 
 Also see: [LMC Style Guide](./LMC Style Guide)
-

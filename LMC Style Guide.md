@@ -58,5 +58,3 @@ Other lines
     ```
                         # Program by Bob Smith
     ```
-
-

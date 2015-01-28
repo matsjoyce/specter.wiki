@@ -10,7 +10,7 @@ Command line options:
  - `-V`, `--version` - display version
 
 Debugging
-=========
+---------
 
 `yaplmc` comes with several debugging levels (the layers stack, so the information about layers above applies):
 

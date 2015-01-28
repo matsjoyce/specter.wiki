@@ -13,7 +13,7 @@ Running (with color markers):
 
 ![](./screenshot4.png)
 
-Assembly error (for explanation see [Assembly Errors](./Assembling#assembly-errors)):
+Assembly error (for explanation see [Assembly Errors](#assembly-errors)):
 
 ![](./screenshot3.png)
 

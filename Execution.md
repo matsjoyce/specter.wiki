@@ -44,8 +44,7 @@ Execution Errors
 
 Note that errors during execution will halt the program.
 
- - `Invalid instruction` - The instruction is not recognised.
- - `Invalid memory address` - The address is not in the range (0 - 99).
+ - `Invalid instruction` - The instruction is not recognised (the instruction is between 1 and 100 or between 903 and 1000). This is often because there is no halt instruction, so the data is being executed.
 
 Other Facts
 -----------

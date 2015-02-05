@@ -3,8 +3,6 @@ The GUI
 
 `yaplmc` comes with a `tkinter` GUI, which may provide a nicer interface to work with.
 
-![](./screenshot.png)
-
 Assembling:
 
 ![](./screenshot2.png)
@@ -30,6 +28,7 @@ Explanation of colors in memory and accumulator:
  - `Red` - Was written to in the last step.
  - `Yellow` - Was read in the last step.
  - `Green` - Instruction was executed in the last step.
+ - `Grey` - Instruction will be executed in the next step.
  - `White` - Nothing happened.
 
 Other notes:

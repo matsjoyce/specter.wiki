@@ -12,7 +12,7 @@ Command line options:
 Debugging
 ---------
 
-`yaplmc` comes with several debugging levels (the layers stack, so the information about layers above applies):
+`specter` comes with several debugging levels (the layers stack, so the information about layers above applies):
 
  0. This is the default. No debug information is printed.
  1. The current instruction is printed, along with the action it will perform.

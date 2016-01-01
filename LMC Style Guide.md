@@ -1,7 +1,7 @@
 LMC Style Guide
 =====================
 
-This guide outlines the style that should be used for all examples which are part of the `yaplmc` project. Files can be checked for conformance by `lmcstyle.py`.
+This guide outlines the style that should be used for all examples which are part of the `specter` project. Files can be checked for conformance by `lmcstyle.py`.
 
 General
 -------

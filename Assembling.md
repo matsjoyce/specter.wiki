@@ -10,7 +10,7 @@ An `lmc` file is composed of lines, with each line in the following format:
 LABEL MNEMONIC ADDRESS
 ```
 
-The `ADDRESS` is only needed for instructions which need an address to function. The `LABEL` is optional, and help with variables and loops.
+The `ADDRESS` is only needed for instructions which need an address to function. The `LABEL` is optional, and helps with variables and loops.
 
 For example, the following are legal lines:
 
@@ -63,7 +63,7 @@ xxx          | DAT           | Data declaration   | Sets the value at its addres
 Assembly
 --------
 
-`yaplmc` assembles a program in the following way:
+`specter` assembles a program in the following way:
 
  - First read the program, remove comments, get the mnemonic and address (if any) and make a table of label to line
  - The list of mnemonics is then converted into a list of numeric codes, with the address (if any) resolved (if it is a label) and combined with the numeric code

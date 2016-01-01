@@ -1,4 +1,4 @@
-Welcome to the yaplmc wiki!
+Welcome to the specter wiki!
 
 Learn about:
 
@@ -6,7 +6,7 @@ Learn about:
  - The [execution process](./Execution)
  - The [CLI](./CLI)
  - The [GUI](./GUI)
- - Also see `yaplmc.py --help`
+ - Also see `specter.py --help`
 
 Overview
 ========
